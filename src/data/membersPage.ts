@@ -4,7 +4,7 @@ import JoaoWalter from '@/images/members/JoaoWalter.jpg'
 import Gustavo from '@/images/members/Gustavo.jpg'
 import EduardoPires from '@/images/members/EduardoPires.jpg'
 import EduardoBarbosa from '@/images/members/Barbosa.jpg'
-import PedroSchuck from '@/images/members/Schuck.jpg'
+import Augusto from '@/images/members/Augusto.jpg'
 import Harry from '@/images/members/harry.jpg'
 import Muranaka from '@/images/members/Muranaka.jpg'
 import Kewyn from '@/images/members/Kewyn.jpg'
@@ -100,11 +100,11 @@ const petianes: MemberType[] = [
     interest: 'Inteligencia Artificial'
   },
   {
-    name: 'Pedro Schuck',
-    imgUrl: PedroSchuck.src,
+    name: 'Augusto',
+    imgUrl: Augusto.src,
     course: 'cic',
-    semester: '2024/1',
-    interest: 'Inteligência Artificial e Ciência de Dados'
+    semester: '2026/2',
+    interest: 'Otimização e Ciência de Dados'
   },
   {
     name: 'Harry',
