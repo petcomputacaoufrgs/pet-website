@@ -13,6 +13,7 @@ import {
   InfoContainer,
   ModalImage,
   ModalOverlay,
+  ZoomHint,
   TopBanner,
 } from './styles'
 import { IBanner } from './types'
@@ -54,6 +55,7 @@ const Banner = ({ title, description, navbar }: IBanner) => {
               </Description>
             ))}
         </div>
+        <ZoomHint>Clique para aproximar</ZoomHint>
       </InfoContainer>
       {isImageOpen && (
         <ModalOverlay

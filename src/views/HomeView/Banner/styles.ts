@@ -56,6 +56,17 @@ export const TopBanner = styled.div`
   pointer-events: auto;
 `
 
+export const ZoomHint = styled.span`
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.25rem;
+  padding: 0.5rem 0.75rem;
+  color: ${(props) => props.theme.colors.white};
+  background: rgba(0, 0, 0, 0.45);
+  font-size: 0.9rem;
+  pointer-events: none;
+`
+
 export const Description = styled.p`
   font-size: 1.3rem;
   color: ${(props) => props.theme.colors.white};
