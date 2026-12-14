@@ -6,6 +6,39 @@ export const Container = styled.div`
   cursor: default;
 `
 
+export const ModalOverlay = styled.div`
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  background: rgba(0, 0, 0, 0.88);
+  cursor: zoom-out;
+`
+
+export const ModalImage = styled.img`
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  cursor: default;
+`
+
+export const CloseButton = styled.button`
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  border: 0;
+  padding: 0.25rem 0.75rem;
+  color: ${(props) => props.theme.colors.white};
+  background: transparent;
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
+`
+
 export const InfoContainer = styled.header`
   position: absolute;
   top: 0;
@@ -13,12 +46,14 @@ export const InfoContainer = styled.header`
   width: 100vw;
   height: 100%;
   padding: 1.5rem;
+  pointer-events: none;
 `
 
 export const TopBanner = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
+  pointer-events: auto;
 `
 
 export const Description = styled.p`
