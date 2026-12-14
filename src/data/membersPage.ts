@@ -7,7 +7,6 @@ import EduardoBarbosa from '@/images/members/Barbosa.jpg'
 import Augusto from '@/images/members/Augusto.jpg'
 import Harry from '@/images/members/harry.jpg'
 import Muranaka from '@/images/members/Muranaka.jpg'
-import Kewyn from '@/images/members/Kewyn.jpg'
 import Bianca from '@/images/members/Bianca.jpg'
 import Nicolas from '@/images/members/nicolasOtero.jpg'
 import Giovanna from '@/images/members/Giovanna.jpg'
@@ -58,13 +57,6 @@ const petianes: MemberType[] = [
     interest: 'Engenharia de Software e Inteligência Artificial',
   },
   {
-    name: 'Kewyn',
-    imgUrl: Kewyn.src,
-    course: 'ecp',
-    semester: '2026/2',
-    interest: 'Cibersegurança e Robótica',
-  },
-  {
     name: 'Laura',
     imgUrl: Muranaka.src,
     course: 'ecp',
@@ -104,7 +96,7 @@ const petianes: MemberType[] = [
     imgUrl: Augusto.src,
     course: 'cic',
     semester: '2026/2',
-    interest: 'Otimização e Ciência de Dados'
+    interest: 'Otimização e Ciência de Dados',
   },
   {
     name: 'Harry',
